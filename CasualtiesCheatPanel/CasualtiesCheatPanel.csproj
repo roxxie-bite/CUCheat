@@ -60,6 +60,7 @@
     <Compile Include="OneHitKillPatch.cs" />
     <Compile Include="PanelBehaviour.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Ru.cs" />
     <Compile Include="SaveSlots.cs" />
     <Compile Include="WorldSnapshot.cs" />
   </ItemGroup>

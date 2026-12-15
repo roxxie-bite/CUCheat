@@ -36,7 +36,7 @@ namespace CasualtiesCheatPanel
 			base.Logger.LogInfo(string.Format("Casualties Cheat Panel {0} loaded. Lang={1} Panel={2} / QuickSave={3} / QuickLoad={4} / Teleport={5}", new object[]
 			{
 				"1.2.0",
-				L.English ? "en" : "zh",
+				L.Code,
 				HotkeySettings.Panel,
 				HotkeySettings.QuickSave,
 				HotkeySettings.QuickLoad,

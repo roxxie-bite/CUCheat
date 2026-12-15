@@ -368,7 +368,7 @@ namespace CasualtiesCheatPanel
 			vector = GameApi.FindFreeSpot(vector);
 			Vector3 position = playerBody.transform.position;
 			Vector3 vector2;
-			vector2..ctor(vector.x, vector.y, position.z);
+			vector2 = new Vector3(vector.x, vector.y, position.z);
 			Vector3 vector3 = vector2 - position;
 			playerBody.transform.position = vector2;
 			Limb[] limbs = playerBody.limbs;
@@ -399,7 +399,7 @@ namespace CasualtiesCheatPanel
 				for (int i = 0; i < 24; i++)
 				{
 					Vector2Int vector2Int2;
-					vector2Int2..ctor(vector2Int.x, vector2Int.y + i);
+					vector2Int2 = new Vector2Int(vector2Int.x, vector2Int.y + i);
 					if (WorldGeneration.world.GetBlock(vector2Int2) == 0)
 					{
 						return WorldGeneration.world.BlockToWorldPos(vector2Int2);

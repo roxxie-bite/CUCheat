@@ -406,13 +406,13 @@ namespace CasualtiesCheatPanel
 			float num = Mathf.Min(this.S(1000f), (float)Screen.width - this.S(40f));
 			float num2 = Mathf.Min(this.S(1040f), (float)Screen.height - this.S(40f));
 			Rect rect;
-			rect..ctor(this.S(20f), this.S(20f), num, num2);
+			rect = new Rect(this.S(20f), this.S(20f), num, num2);
 			GUI.Box(rect, GUIContent.none, this._windowStyle);
 			GUILayout.BeginArea(new Rect(rect.x + this.S(14f), rect.y + this.S(10f), rect.width - this.S(28f), rect.height - this.S(20f)));
 			GUILayout.BeginHorizontal(Array.Empty<GUILayoutOption>());
 			GUILayout.Label(L.T("未知伤亡 · 控制面板", "Casualties: Unknown · Cheat Panel"), this._titleStyle, Array.Empty<GUILayoutOption>());
 			GUILayout.FlexibleSpace();
-			if (GUILayout.Button(L.English ? "中文" : "English", this._buttonStyle, new GUILayoutOption[]
+			if (GUILayout.Button(L.NextLanguageName(), this._buttonStyle, new GUILayoutOption[]
 			{
 				GUILayout.Width(this.S(110f)),
 				GUILayout.Height(this.S(28f))
@@ -1058,7 +1058,7 @@ namespace CasualtiesCheatPanel
 			}
 			GUILayout.Space(16f);
 			GUILayout.Label(L.T("界面语言", "Language"), this._labelStyle, Array.Empty<GUILayoutOption>());
-			GUILayout.Label(L.T("当前：中文。点击标题栏右侧的 English 切换到英文。", "Current: English. Click 中文 in the title bar to switch to Chinese."), this._smallStyle, Array.Empty<GUILayoutOption>());
+			GUILayout.Label(L.LanguageHint(), this._smallStyle, Array.Empty<GUILayoutOption>());
 			GUILayout.Space(18f);
 			GUILayout.Label(L.T("信息", "Info"), this._labelStyle, Array.Empty<GUILayoutOption>());
 			GUILayout.Label(string.Format(L.T("控制面板 {0}（BepInEx 5 / Unity 2022）", "Panel {0} (BepInEx 5 / Unity 2022)"), "1.2.0"), this._smallStyle, Array.Empty<GUILayoutOption>());
